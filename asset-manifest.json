@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Reactpro/static/css/main.0bc48946.css",
+    "main.js": "/Reactpro/static/js/main.fbca0002.js",
+    "static/js/453.96453769.chunk.js": "/Reactpro/static/js/453.96453769.chunk.js",
+    "index.html": "/Reactpro/index.html",
+    "main.0bc48946.css.map": "/Reactpro/static/css/main.0bc48946.css.map",
+    "main.fbca0002.js.map": "/Reactpro/static/js/main.fbca0002.js.map",
+    "453.96453769.chunk.js.map": "/Reactpro/static/js/453.96453769.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0bc48946.css",
+    "static/js/main.fbca0002.js"
+  ]
+}
