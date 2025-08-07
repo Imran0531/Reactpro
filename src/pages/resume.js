@@ -1,6 +1,4 @@
-import React from "react";
-
-function Resume() {
+function resume() {
   return (
     <div>
       <h1>My Resume</h1>
@@ -15,4 +13,4 @@ function Resume() {
   );
 }
 
-export default Resume;
+export default resume;
